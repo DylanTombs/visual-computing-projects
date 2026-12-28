@@ -1,0 +1,15 @@
+{
+  "take": "take.mp4",
+  "character": "character.png",
+  "background": "background.png",
+  "start": 0.4,
+  "end": 13.2,
+  "reveal_pinch": 2,
+  "clear_face_at": 2.0,
+  "your_face": [900, 440, 190, 250],
+  "your_head": [905, 421],
+  "their_head": [783.75, 450.66],
+  "their_neck": [613.94, 836.0],
+  "size": 1.30144,
+  "outline": true
+}
