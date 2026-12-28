@@ -6,6 +6,8 @@ Effects you control with your hands, made with a webcam or phone and Python. Eac
 |---|---|---|
 | 1 | [`spiderman/`](spiderman/) | Hold a window between your hands and it shows a colour lens. Pinch it shut, open it again, and you're Spider-Man in New York |
 
+![Holding a window between two hands: a colour lens, then a pinch, then Spider-Man in New York](img/spiderman.gif)
+
 ## Start
 
 Needs Python 3.13 and [ffmpeg](https://ffmpeg.org/). Filming needs a Mac.
@@ -18,7 +20,7 @@ pip install -r requirements.txt
 python -m spiderman film
 ```
 
-Then follow [the how-to](spiderman/README.md). No footage or character pictures are in this repo: you bring your own.
+Then follow [the how-to](spiderman/README.md). The full footage and character pictures aren't in this repo: you bring your own.
 
 Tests: `python -m pytest tests`
 

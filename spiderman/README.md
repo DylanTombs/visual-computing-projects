@@ -3,6 +3,8 @@
 Frame a window with your thumbs and index fingers: it shows a colour lens. Pinch both hands shut, open them again, and the window
 shows Spider-Man in front of a New York skyline, moving with your head. Free, made on the Mac, no AI video tool.
 
+![Holding a window between two hands: a colour lens, then a pinch, then Spider-Man in New York](../img/spiderman.gif)
+
 **The trick:** Spider-Man is one still picture. He is cut out, laid over an empty city, and moved to follow your head in the clip.
 You only see him through the window, so one good picture is enough.
 
